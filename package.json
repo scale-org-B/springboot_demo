@@ -1,0 +1,17 @@
+{
+    "name": "HelloWorld",
+    "version": "0.1.0",
+    "description": " Hello World ",
+    "main": "index.js",
+    "devDependencies": {
+      "sonarqube-scanner": "^2.0.2"
+    },
+    "engines": {
+      "node": ">=4.0.0"
+    },
+    "scripts": {
+      "sonar": "node_modules/sonar-scanner/bin/"
+    },
+    "author": "Nick Lerman",
+    "license": ""
+}
